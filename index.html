@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pâtisserie Benkhelifa — El Kouba, Alger | Depuis 2009</title>
+    <meta
+      name="description"
+      content="Pâtisserie Benkhelifa à El Kouba, Alger. Macarons artisanaux, Claudy Cake, flans pâtissiers, tartes et gâteaux sur mesure. Depuis 2009, maison mère à Khenchela."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600;6..96,700&family=Jost:wght@400;500;600&family=Tajawal:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/jpeg" href="./images/logo.jpg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Owner Demo Preview Bar -->
+    <div class="demo-bar" role="region" aria-label="Aperçu maquette">
+      <div class="container demo-bar-inner">
+        <p class="demo-bar-text" data-i18n="demoBarText">
+          Maquette conçue pour Pâtisserie Benkhelifa — El Kouba, Alger
+        </p>
+        <button type="button" class="demo-bar-btn" id="openOwnerModalBtn" data-i18n="demoBarBtn">
+          Voir l'aperçu réception commande
+        </button>
+      </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#accueil" class="brand" aria-label="Pâtisserie Benkhelifa Alger">
+          <img
+            src="./images/logo.jpg"
+            alt="Monogramme BK Pâtisserie Benkhelifa"
+            class="brand-logo"
+            width="44"
+            height="44"
+          />
+          <span class="brand-copy">
+            <span class="brand-name">Pâtisserie Benkhelifa</span>
+            <span class="brand-sub" data-i18n="brandSub">El Kouba, Alger · Depuis 2009</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Navigation principale">
+          <a href="#carte" data-i18n="navCarte">La Carte</a>
+          <a href="#commander" data-i18n="navOrder">Sur Mesure</a>
+          <a href="#maison" data-i18n="navHouse">La Maison</a>
+          <a href="#boutique" data-i18n="navVisit">Boutique</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="lang-switch" id="langSwitch" aria-label="Changer la langue">
+            <span class="lang-opt active" data-lang="fr">FR</span>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <span class="lang-opt" data-lang="ar">العربية</span>
+          </button>
+          <a href="#commander" class="btn btn-crimson btn-sm" data-i18n="headerCta">Commander</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="accueil">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero-layout">
+          <div class="hero-content">
+            <p class="hero-origin" data-i18n="heroOrigin">
+              Maison mère à Khenchela depuis 2009 — Boutique El Kouba, Alger
+            </p>
+            <h1 class="hero-title" data-i18n="heroTitle">
+              La même excellence, le même goût raffiné au cœur d'El Kouba.
+            </h1>
+            <p class="hero-lead" data-i18n="heroLead">
+              Macarons artisanaux, Claudy Cake, flans pâtissiers et gâteaux d'événements façonnés chaque matin. Commandez en ligne pour un retrait en boutique ou une livraison sur Alger.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#commander" class="btn btn-crimson btn-lg" data-i18n="heroPrimaryCta">
+                Passer une commande
+              </a>
+              <a href="tel:+213560422302" class="btn btn-outline-light btn-lg">
+                <span data-i18n="heroCallPrefix">Appeler</span>
+                <span dir="ltr">0560 42 23 02</span>
+              </a>
+            </div>
+
+            <dl class="hero-facts">
+              <div class="hero-fact">
+                <dt data-i18n="factAddrLabel">Adresse</dt>
+                <dd data-i18n="factAddrVal">El Kouba, Alger 16050</dd>
+              </div>
+              <div class="hero-fact">
+                <dt data-i18n="factServiceLabel">Service</dt>
+                <dd data-i18n="factServiceVal">Boutique & Livraison Alger</dd>
+              </div>
+              <div class="hero-fact">
+                <dt data-i18n="factCommunityLabel">Communauté</dt>
+                <dd data-i18n="factCommunityVal">16,2k abonnés @patisserie_benkhelifa_alger</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="hero-media">
+            <img
+              src="./images/photo-3.jpg"
+              alt="Plateaux de macarons framboise, vanille et pistache devant le mur doré Pâtisserie Benkhelifa Depuis 2009 à El Kouba"
+              class="hero-photo"
+              width="1080"
+              height="1080"
+            />
+            <figcaption class="hero-caption" data-i18n="heroCaption">
+              Macarons framboise, vanille et pistache — Vitrine d'El Kouba
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Signature Creations / La Carte -->
+      <section id="carte" class="section-carte">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <h2 class="section-title" data-i18n="carteTitle">Nos créations du jour</h2>
+              <p class="section-desc" data-i18n="carteDesc">
+                Sélectionnez vos pâtisseries pour préparer votre commande WhatsApp en quelques secondes, ou découvrez nos pièces montées sur mesure.
+              </p>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Catégories de pâtisseries">
+              <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true" data-i18n="catAll">
+                Tout
+              </button>
+              <button type="button" class="filter-btn" data-filter="signatures" role="tab" aria-selected="false" data-i18n="catSignatures">
+                Signatures
+              </button>
+              <button type="button" class="filter-btn" data-filter="flans" role="tab" aria-selected="false" data-i18n="catFlans">
+                Tartes & Flans
+              </button>
+              <button type="button" class="filter-btn" data-filter="events" role="tab" aria-selected="false" data-i18n="catEvents">
+                Sur Mesure
+              </button>
+            </div>
+          </div>
+
+          <div class="creations-grid" id="creationsGrid">
+            <!-- Feature wide item 1: Macarons -->
+            <article class="creation-item creation-featured" data-category="signatures">
+              <div class="creation-media">
+                <img
+                  src="./images/photo-3.jpg"
+                  alt="Assortiment de macarons framboise, vanille et pistache Pâtisserie Benkhelifa"
+                />
+              </div>
+              <div class="creation-body">
+                <div class="creation-top">
+                  <h3 class="creation-name" data-i18n="itemMacaronTitle">Coffret Macarons Artisanaux</h3>
+                  <span class="creation-tag" data-i18n="tagDaily">Vitrine du jour</span>
+                </div>
+                <p class="creation-text" data-i18n="itemMacaronDesc">
+                  Coques fines et ganaches onctueuses : framboise intense, vanille bourbon et pistache torréfiée. Disponibles à l'unité ou en coffrets cadeaux.
+                </p>
+                <div class="creation-footer">
+                  <span class="creation-meta" data-i18n="itemMacaronMeta">Coffret 6, 12 ou 24 pièces</span>
+                  <button
+                    type="button"
+                    class="btn-add"
+                    data-item-fr="Coffret Macarons Artisanaux"
+                    data-item-ar="علبة ماكارون تقليدية"
+                    data-i18n="btnSelectItem"
+                  >
+                    Choisir pour ma commande
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 2: Claudy Cake -->
+            <article class="creation-item" data-category="signatures">
+              <div class="creation-media">
+                <img
+                  src="./images/photo-1.jpg"
+                  alt="Claudy Cake au cœur fondant chocolat de la Pâtisserie Benkhelifa Kouba"
+                  class="img-claudy"
+                />
+              </div>
+              <div class="creation-body">
+                <div class="creation-top">
+                  <h3 class="creation-name" data-i18n="itemClaudyTitle">Claudy Cake</h3>
+                  <span class="creation-tag tag-crimson" data-i18n="tagBest">Spécialité Kouba</span>
+                </div>
+                <p class="creation-text" data-i18n="itemClaudyDesc">
+                  Biscuit moelleux au chocolat noir, cœur coulant intense et nuage de crème légère. Disponible en format individuel ou à partager.
+                </p>
+                <div class="creation-footer">
+                  <span class="creation-meta" data-i18n="itemClaudyMeta">Chocolat · Framboise · Mangue</span>
+                  <button
+                    type="button"
+                    class="btn-add"
+                    data-item-fr="Claudy Cake"
+                    data-item-ar="كيكة الغيمة (Claudy Cake)"
+                    data-i18n="btnSelectItem"
+                  >
+                    Choisir pour ma commande
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 3: Flan Pâtissier -->
+            <article class="creation-item" data-category="flans">
+              <div class="creation-media">
+                <img
+                  src="./images/flan-patissier.jpg"
+                  alt="Flan pâtissier artisanal à la pistache et au chocolat sur assiette en porcelaine"
+                />
+              </div>
+              <div class="creation-body">
+                <div class="creation-top">
+                  <h3 class="creation-name" data-i18n="itemFlanTitle">Flans Pâtissiers</h3>
+                  <span class="creation-tag" data-i18n="tagFresh">Fait chaque matin</span>
+                </div>
+                <p class="creation-text" data-i18n="itemFlanDesc">
+                  Pâte feuilletée croustillante et appareil crémeux décliné en pistache, chocolat noir, praliné noisette et vanille classique.
+                </p>
+                <div class="creation-footer">
+                  <span class="creation-meta" data-i18n="itemFlanMeta">À la part ou entier sur commande</span>
+                  <button
+                    type="button"
+                    class="btn-add"
+                    data-item-fr="Flan Pâtissier (Pistache / Chocolat / Praliné)"
+                    data-item-ar="فلان باتيسيي (فستق / شوكولاتة / براليني)"
+                    data-i18n="btnSelectItem"
+                  >
+                    Choisir pour ma commande
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 4: Tartelettes, Éclairs & Mille-feuilles -->
+            <article class="creation-item" data-category="flans">
+              <div class="creation-media">
+                <img
+                  src="./images/tartelettes-eclairs.jpg"
+                  alt="Tartelettes aux fraises, éclairs au chocolat et mille-feuilles en vitrine"
+                />
+              </div>
+              <div class="creation-body">
+                <div class="creation-top">
+                  <h3 class="creation-name" data-i18n="itemTarteTitle">Tartelettes, Éclairs & Mille-feuilles</h3>
+                  <span class="creation-tag" data-i18n="tagClassic">Grands classiques</span>
+                </div>
+                <p class="creation-text" data-i18n="itemTarteDesc">
+                  Tartelettes aux fruits frais de saison, éclairs garnis minute et mille-feuilles caramélisés dans le respect de la tradition.
+                </p>
+                <div class="creation-footer">
+                  <span class="creation-meta" data-i18n="itemTarteMeta">Plateaux gourmands disponibles</span>
+                  <button
+                    type="button"
+                    class="btn-add"
+                    data-item-fr="Assortiment Tartelettes, Éclairs & Mille-feuilles"
+                    data-item-ar="تشكيلة تارتولات، إكلير وميلفاي"
+                    data-i18n="btnSelectItem"
+                  >
+                    Choisir pour ma commande
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 5: Gâteaux d'événements Sur Mesure -->
+            <article class="creation-item creation-featured" data-category="events">
+              <div class="creation-media">
+                <img
+                  src="./images/photo-2.jpg"
+                  alt="Gâteau de mariage et fiançailles sur mesure habillé de volants blancs, roses rouges et blanches avec initiales dorées"
+                />
+              </div>
+              <div class="creation-body">
+                <div class="creation-top">
+                  <h3 class="creation-name" data-i18n="itemEventTitle">Gâteaux d'Événements Sur Mesure</h3>
+                  <span class="creation-tag tag-brass" data-i18n="tagCustom">Sur réservation 48h</span>
+                </div>
+                <p class="creation-text" data-i18n="itemEventDesc">
+                  Mariages, fiançailles, anniversaires et réceptions familiales : finitions florales, initiales dorées et garnitures au choix adaptées au nombre d'invités.
+                </p>
+                <div class="creation-footer">
+                  <span class="creation-meta" data-i18n="itemEventMeta">De 10 à 80+ parts · Personnalisation complète</span>
+                  <button
+                    type="button"
+                    class="btn-add"
+                    data-item-fr="Gâteau d'Événement Sur Mesure"
+                    data-item-ar="كيكة مناسبات حسب الطلب"
+                    data-i18n="btnSelectItem"
+                  >
+                    Configurer mon gâteau
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Order & Custom Cake Configurator -->
+      <section id="commander" class="section-order">
+        <div class="container order-layout">
+          <div class="order-intro">
+            <h2 class="section-title light" data-i18n="orderTitle">
+              Préparez votre commande en 30 secondes
+            </h2>
+            <p class="order-desc" data-i18n="orderDesc">
+              Choisissez vos pâtisseries ou configurez un gâteau sur mesure. Votre récapitulatif s'ouvre directement sur WhatsApp au 0560 42 23 02 pour confirmation rapide avec l'équipe d'El Kouba.
+            </p>
+
+            <div class="order-summary-box" aria-live="polite">
+              <div class="summary-head">
+                <span class="summary-title" data-i18n="summaryHeading">Récapitulatif en direct</span>
+                <button type="button" class="summary-clear" id="clearSelectionBtn" data-i18n="summaryClear">
+                  Réinitialiser
+                </button>
+              </div>
+              <ul class="summary-list" id="summaryList"></ul>
+              <p class="summary-note" data-i18n="summaryNote">
+                Aucun paiement en ligne requis. L'équipe vous confirme la disponibilité et le tarif sur WhatsApp.
+              </p>
+            </div>
+          </div>
+
+          <form class="order-form" id="orderForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="orderType" data-i18n="lblOrderType">Type de commande</label>
+                <select id="orderType" name="orderType">
+                  <option value="boutique" data-i18n="optBoutique">Assortiment boutique (Macarons, Flans, Claudy Cake)</option>
+                  <option value="custom" data-i18n="optCustom">Gâteau sur mesure (Mariage, Fiançailles, Anniversaire)</option>
+                  <option value="plateau" data-i18n="optPlateau">Plateaux & Réception entreprise / famille</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="orderParts" data-i18n="lblParts">Format / Nombre de parts</label>
+                <select id="orderParts" name="orderParts">
+                  <option value="Coffret 6 à 12 pièces" data-i18n="optSize1">Coffret 6 à 12 pièces</option>
+                  <option value="Gâteau 8 à 12 parts" data-i18n="optSize2">Gâteau 8 à 12 parts</option>
+                  <option value="Gâteau 15 à 25 parts" data-i18n="optSize3">Gâteau 15 à 25 parts</option>
+                  <option value="Pièce événement 30+ parts" data-i18n="optSize4">Pièce événement 30+ parts</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="orderFlavor" data-i18n="lblFlavor">Saveur principale</label>
+                <select id="orderFlavor" name="orderFlavor">
+                  <option value="Chocolat Noir & Praliné" data-i18n="optFlav1">Chocolat Noir & Praliné</option>
+                  <option value="Pistache & Framboise" data-i18n="optFlav2">Pistache & Framboise</option>
+                  <option value="Vanille & Fruits rouges" data-i18n="optFlav3">Vanille & Fruits rouges</option>
+                  <option value="Assortiment varié" data-i18n="optFlav4">Assortiment varié</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="orderDelivery" data-i18n="lblDelivery">Mode de remise</label>
+                <select id="orderDelivery" name="orderDelivery">
+                  <option value="Retrait en boutique (El Kouba)" data-i18n="optPickup">Retrait en boutique (El Kouba)</option>
+                  <option value="Livraison à Alger" data-i18n="optDeliver">Livraison à Alger</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="orderDate" data-i18n="lblDate">Date souhaitée</label>
+                <input type="date" id="orderDate" name="orderDate" required />
+              </div>
+              <div class="field">
+                <label for="customerName" data-i18n="lblName">Votre nom</label>
+                <input type="text" id="customerName" name="customerName" placeholder="Ex. Amine B." required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="orderNotes" data-i18n="lblNotes">Précisions (inscription, couleurs, parfum souhaité)</label>
+              <textarea
+                id="orderNotes"
+                name="orderNotes"
+                rows="3"
+                placeholder="Ex. Initiales N & M en doré, retrait vers 17h..."
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-crimson btn-lg btn-block" data-i18n="btnSendOrder">
+                Envoyer la demande sur WhatsApp
+              </button>
+              <a href="tel:+213560422302" class="btn btn-outline-dark btn-lg" data-i18n="btnCallDirect">
+                Appeler le 0560 42 23 02
+              </a>
+            </div>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <!-- Heritage / La Maison -->
+      <section id="maison" class="section-house">
+        <div class="container house-layout">
+          <figure class="house-media">
+            <img
+              src="./images/photo-2.jpg"
+              alt="Gâteau de cérémonie blanc et roses rouges signé Pâtisserie Benkhelifa"
+            />
+          </figure>
+
+          <div class="house-content">
+            <h2 class="section-title" data-i18n="houseTitle">
+              De Khenchela à El Kouba, un savoir-faire transmis depuis 2009.
+            </h2>
+            <p class="house-text" data-i18n="houseP1">
+              Née à Khenchela en 2009, la Maison Benkhelifa a bâti sa réputation sur la régularité de ses cuissons, la qualité des ingrédients et le soin apporté à chaque finition.
+            </p>
+            <p class="house-text" data-i18n="houseP2">
+              Aujourd'hui installée à El Kouba (Alger), la boutique perpétue la même exigence : des pâtisseries françaises et créations contemporaines renouvelées chaque jour, ainsi que des pièces sur mesure pensées pour vos grands moments.
+            </p>
+
+            <div class="house-pillars">
+              <div class="pillar">
+                <span class="pillar-num">2009</span>
+                <span class="pillar-label" data-i18n="pillar1">Maison fondée à Khenchela</span>
+              </div>
+              <div class="pillar">
+                <span class="pillar-num">16,2k</span>
+                <span class="pillar-label" data-i18n="pillar2">Clients fidèles sur Instagram</span>
+              </div>
+              <div class="pillar">
+                <span class="pillar-num">7j/7</span>
+                <span class="pillar-label" data-i18n="pillar3">Préparation fraîche chaque matin</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Boutique & Contact -->
+      <section id="boutique" class="section-visit">
+        <div class="container visit-layout">
+          <div class="visit-info">
+            <h2 class="section-title light" data-i18n="visitTitle">Nous trouver à El Kouba</h2>
+            <p class="visit-desc" data-i18n="visitDesc">
+              Passez directement découvrir la vitrine du jour ou contactez-nous par téléphone et WhatsApp pour réserver vos coffrets et gâteaux.
+            </p>
+
+            <ul class="visit-details">
+              <li>
+                <span class="detail-label" data-i18n="lblAddress">Adresse</span>
+                <span class="detail-value" data-i18n="valAddress">Pâtisserie Benkhelifa — El Kouba, 16050 Alger</span>
+              </li>
+              <li>
+                <span class="detail-label" data-i18n="lblPhone">Commandes & infos</span>
+                <a class="detail-value detail-link" href="tel:+213560422302" dir="ltr">0560 42 23 02</a>
+              </li>
+              <li>
+                <span class="detail-label" data-i18n="lblIg">Instagram</span>
+                <a
+                  class="detail-value detail-link"
+                  href="https://www.instagram.com/patisserie_benkhelifa_alger/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  dir="ltr"
+                >
+                  @patisserie_benkhelifa_alger
+                </a>
+              </li>
+              <li>
+                <span class="detail-label" data-i18n="lblDeliveryNote">Livraison</span>
+                <span class="detail-value" data-i18n="valDelivery">Disponible sur Alger selon commande</span>
+              </li>
+            </ul>
+
+            <div class="visit-actions">
+              <a
+                href="https://wa.me/213560422302"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-crimson btn-lg"
+                data-i18n="btnWhatsapp"
+              >
+                Écrire sur WhatsApp
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Patisserie+Benkhelifa+El+Kouba+Alger"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-light btn-lg"
+                data-i18n="btnMaps"
+              >
+                Ouvrir l'itinéraire Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="visit-card">
+            <img
+              src="./images/logo.jpg"
+              alt="Logo Pâtisserie Benkhelifa"
+              class="visit-logo"
+              width="72"
+              height="72"
+            />
+            <p class="visit-quote" data-i18n="visitQuote">
+              « La même excellence, le même goût raffiné. »
+            </p>
+            <p class="visit-origin" data-i18n="visitOrigin">
+              El Kouba, Alger · Maison mère Khenchela
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p data-i18n="footerCopy">© Pâtisserie Benkhelifa Alger — El Kouba. Depuis 2009.</p>
+        <p class="footer-credit">
+          <span data-i18n="footerDemo">Maquette proposée par</span>
+          <a href="https://zaki-dev.me" target="_blank" rel="noopener noreferrer">Azzouz Zaki</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Owner Preview Modal (shows how orders arrive cleanly) -->
+    <dialog class="owner-modal" id="ownerModal" aria-labelledby="ownerModalTitle">
+      <div class="modal-inner">
+        <div class="modal-head">
+          <h3 id="ownerModalTitle" data-i18n="modalTitle">Aperçu d'une commande reçue sur WhatsApp</h3>
+          <button type="button" class="modal-close" id="closeOwnerModalBtn" aria-label="Fermer">&times;</button>
+        </div>
+        <p class="modal-intro" data-i18n="modalIntro">
+          Au lieu de gérer des messages dispersés en DM sans date ni format, chaque client vous envoie automatiquement une fiche structurée :
+        </p>
+        <pre class="modal-sample" id="modalSample">Salam Pâtisserie Benkhelifa,
+Je souhaite passer une commande :
+- Type : Gâteau sur mesure (Mariage / Anniversaire)
+- Articles : Gâteau d'Événement Sur Mesure, Coffret Macarons Artisanaux
+- Format : Gâteau 15 à 25 parts
+- Saveur : Pistache & Framboise
+- Remise : Retrait en boutique (El Kouba)
+- Date : Vendredi 17h
+- Nom : Amine B.</pre>
+        <div class="modal-foot">
+          <button type="button" class="btn btn-crimson btn-sm" id="modalCloseCta" data-i18n="modalClose">
+            Fermer l'aperçu
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
